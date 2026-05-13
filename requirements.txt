@@ -1,0 +1,9 @@
+gradio
+transformers
+torch
+pdfplumber
+python-docx
+python-pptx
+reportlab
+sentencepiece
+graphviz
